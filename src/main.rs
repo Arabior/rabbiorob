@@ -142,7 +142,7 @@ fn codeGen(){
 }
 
 fn main() {
-    let source = std::fs::read_to_string("rabbiorob0h.rbl").unwrap();
+    let source = std::fs::read_to_string("rabbiorob-bootstrap.rbl").unwrap();
     let tokens = lexer(&source);
     codeGen();
 }
