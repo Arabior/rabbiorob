@@ -19,7 +19,7 @@ enum Token {
     File, // File
     Table, // Table
     Char, // Character
-    Uvttu, // Unmoderate variable type table unit
+    Uvttu, //Unchecked variable-type table unit (can hold any type)
 
     // Character
     Open_quot,
