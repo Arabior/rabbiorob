@@ -12,7 +12,7 @@ enum Token {
     Function,
     Int(u8), //entier
     String, //string
-    Noth, //zehma nil
+    Noth, //~= nil/None 
     Real,  //real number
     Bool(u8), // boolean
     Mva, // Memory variable acces
