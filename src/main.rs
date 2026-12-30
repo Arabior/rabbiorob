@@ -6,22 +6,22 @@ use std::io;
 #[allow(non_camel_case_types)]
 #[derive(Debug)]
 enum Token {
-    //Variable
+    // Variable
     Ident,
     Init,
     Function,
-    Int(u8), //entier
-    String, //string
-    Noth, //~= nil/None 
-    Real,  //real number
-    Bool(u8), // boolean
-    Mva, // Memory variable acces
-    File, // fichier
-    Table, //Table
-    Char, //character
+    Int(u8), // Integer
+    String, // String
+    Noth, // ~= nil/None
+    Real,  // Real number
+    Bool(u8), // Boolean
+    Mva, // Memory variable access
+    File, // File
+    Table, // Table
+    Char, // Character
     Uvttu, // Unmoderate variable type table unit
 
-    //char 
+    // Character
     Open_quot,
     Close_quot,
     Semi_Colon,
@@ -44,8 +44,8 @@ enum Token {
     Open_Bracket,
     Close_Bracket,
     Interrogation,
-    
-    //Processor
+
+    // Processor
     If,
     Else,
     Elseif,
@@ -55,14 +55,14 @@ enum Token {
     Match,
     Case,
 
-    //Control
+    // Control
     Continue,
     Break,
     Return,
     Retry,
     Repeat,
 
-    //Prefonction
+    // Built-in functions
     Log,
     Owner_Memory,
     Free,
@@ -97,7 +97,7 @@ fn lexer(source: &str) -> Vec<(String, Token, usize)>{
     }
 
     while let Some(c) = chars.next() {
-        
+
         match c {
             c if c.is_ascii_alphabetic() => {
                 let mut word = String::new();
@@ -138,7 +138,7 @@ fn lexer(source: &str) -> Vec<(String, Token, usize)>{
 }
 
 fn codeGen(){
-    
+
 }
 
 fn main() {
